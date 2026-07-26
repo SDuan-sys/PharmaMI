@@ -1,0 +1,7 @@
+Sensor Pair,RMI (fwd),RMI (rev),Net RMI,Sign-implied ordering,Asym. Ratio
+produced-waste,1.0639,1.5234,-0.4595,waste -> produced,0.3016
+produced-cyl_main,0.4932,0.5007,-0.0075,cyl_main -> produced,0.0150
+produced-main_comp,0.0919,0.0621,0.0297,produced -> main_comp,0.3237
+fom-main_comp,0.0752,0.0382,0.0370,fom -> main_comp,0.4918
+pre_comp-main_comp,0.0451,0.0319,0.0133,pre_comp -> main_comp,0.2944
+main_comp-stiffness,0.0392,0.0366,0.0027,main_comp -> stiffness,0.0676

@@ -1,0 +1,13 @@
+Target Sensor,R2 (OLS),±,Redundancy
+tbl_speed,0.999,0.002,HIGH
+fom,0.998,0.003,HIGH
+cyl_pre,0.585,0.509,MEDIUM
+SREL,0.012,0.118,LOW
+stiffness,-0.493,0.487,LOW
+produced,-1.0,0.806,LOW
+tbl_fill,-1.79,2.288,LOW
+main_comp,-3.934,5.232,LOW
+ejection,-4.231,5.806,LOW
+cyl_main,-6.509,8.376,LOW
+waste,-11.144,12.202,LOW
+pre_comp,-34.167,63.376,LOW

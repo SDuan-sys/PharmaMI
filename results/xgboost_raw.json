@@ -1,0 +1,32 @@
+{
+  "method": "XGBoost raw 12D features",
+  "features": [
+    "tbl_speed",
+    "fom",
+    "main_comp",
+    "tbl_fill",
+    "SREL",
+    "pre_comp",
+    "produced",
+    "waste",
+    "cyl_main",
+    "cyl_pre",
+    "stiffness",
+    "ejection"
+  ],
+  "single_split_auc": 0.954,
+  "temporal_folds": [
+    0.8547,
+    0.7113,
+    0.618,
+    0.7867,
+    0.7993
+  ],
+  "temporal_mean": 0.754,
+  "temporal_std": 0.0916,
+  "comparison": {
+    "xgboost_8feat_temporal": 0.6923,
+    "ae_scratch_temporal": 0.7447
+  },
+  "interpretation": "Raw 12D temporal AUC=0.7540. If <0.692, raw features do not rescue temporal performance. If >0.710, raw features outperform engineered features temporally."
+}

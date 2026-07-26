@@ -1,0 +1,4 @@
+method,AUC_CV,AUC_std
+"LSTM-AE (1L, Antonucci 2025)",0.7311,0.0329
+"LSTM-AE (3L, Aghaee 2023)",0.7224,0.0658
+Physics LSTM-AE,0.714,0.0565

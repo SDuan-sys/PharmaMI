@@ -1,0 +1,6 @@
+Strategy,Temporal Mean,Std,Δ vs. Baseline,Folds
+Standard pretraining (baseline),0.678,±0.134,—,"[0.772, 0.631, 0.550, 0.576, 0.861]"
+Incremental fine-tuning (encoder unfrozen),0.556,—,−0.122,"[0.799, 0.320]"
+Domain Randomization (seed 0),0.499,±0.072,−0.179,"[0.417, 0.426, 0.535, 0.571, 0.543]"
+Domain Randomization (seed 1),0.465,±0.192,−0.213,"[0.264, 0.264, 0.602, 0.515, 0.680]"
+Domain Randomization (seed 2),0.511,±0.112,−0.166,"[0.326, 0.504, 0.604, 0.530, 0.593]"

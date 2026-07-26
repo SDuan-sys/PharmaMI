@@ -1,0 +1,9 @@
+Feature,Max AUC Drop,Drift Level,Vulnerability
+anomaly_score,0.208,2%,Critical
+fom_mean,0.059,50%,Moderate
+tbl_speed_mean,0.04,10%,Moderate
+SREL_production_mean,0.026,1%,Moderate
+total_waste,0.026,50%,Moderate
+startup_waste,0.0,—,Robust
+tbl_speed_0_duration,0.0,—,Robust
+weekend,0.0,—,Robust

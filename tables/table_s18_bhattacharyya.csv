@@ -1,0 +1,14 @@
+Sensor,Bhattacharyya Coeff.,Interpretation
+tbl_fill,0.997,Near-perfect overlap
+pre_comp,0.993,Near-perfect
+cyl_main,0.99,Near-perfect
+main_comp,0.977,Near-perfect
+cyl_pre,0.961,Near-perfect
+waste,0.959,Near-perfect
+SREL,0.93,Near-perfect
+produced,0.898,Good
+stiffness,0.881,Good
+tbl_speed,0.875,Good
+ejection,0.859,Good
+fom,0.846,Good
+Mean,0.93,—

@@ -1,0 +1,4 @@
+Pretraining Strategy,Temporal Mean,Std,Δ vs. Baseline
+Tablet Compression (baseline),0.525,—,—
+Fermentation (IndPenSim),0.632,0.176,+0.107
+Fermentation + DR,0.552,0.194,+0.027

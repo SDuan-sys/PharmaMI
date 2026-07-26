@@ -1,0 +1,2 @@
+method,AUC_single,PR_AUC_single,eval,n_train,n_test,pos_test
+MLP-AE (reconstruction),0.9288,0.7,Single split 70/30,159,90,19

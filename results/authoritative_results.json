@@ -1,0 +1,272 @@
+{
+  "_comment": "Source of truth for validator-covered headline values. Version 20260726N: JPI submission repair; control-experiment edge counts and inference boundaries synchronized.",
+  "_generated": "2026-07-26",
+  "_note": "Temporal AE+Transfer has TWO estimates: (1) single representative run 0.678, (2) 20-run aggregate 0.525. The 0.525 is authoritative for cross-method comparisons. The AE+Transfer random-CV estimate (0.919) used 200 batch windows from the INITIAL production segment, whereas the temporal estimate (0.525) used full-campaign batch means (see Supplementary provenance note); DR / MLP / LSTM artifacts likewise derive from the external runs and are not re-runnable inside this package.",
+  "control_experiment": {
+    "mi_edges": 33,
+    "partial_correlation_edges": 34,
+    "lasso_edges": 28,
+    "partial_correlation_threshold": "absolute partial r > 0.1",
+    "jaccard_mi_partial_correlation": 0.34,
+    "jaccard_mi_lasso": 0.3261,
+    "jaccard_partial_correlation_lasso": 0.3191,
+    "source": "analysis_output/D_FINAL_control_experiment.csv"
+  },
+  "residualized_lagged_mi_screen": {
+    "description": "Exploratory residualized lagged-MI asymmetry screen; not conditional transfer entropy and not evidence of causal or predictive direction.",
+    "subset_batches": 55,
+    "subset_timepoints": 27500,
+    "produced_waste": {
+      "net": -0.4595,
+      "asymmetry_ratio": 0.3016,
+      "rmi_fwd": 1.0639,
+      "rmi_rev": 1.5234,
+      "sign_implied_ordering": "waste -> produced"
+    },
+    "produced_cyl_main": {
+      "net": -0.0075,
+      "asymmetry_ratio": 0.015,
+      "rmi_fwd": 0.4932,
+      "rmi_rev": 0.5007,
+      "sign_implied_ordering": "cyl_main -> produced"
+    },
+    "produced_main_comp": {
+      "net": 0.0297,
+      "asymmetry_ratio": 0.3237,
+      "rmi_fwd": 0.0919,
+      "rmi_rev": 0.0621,
+      "sign_implied_ordering": "produced -> main_comp"
+    },
+    "fom_main_comp": {
+      "net": 0.037,
+      "asymmetry_ratio": 0.4918,
+      "rmi_fwd": 0.0752,
+      "rmi_rev": 0.0382,
+      "sign_implied_ordering": "fom -> main_comp"
+    },
+    "pre_comp_main_comp": {
+      "net": 0.0133,
+      "asymmetry_ratio": 0.2944,
+      "rmi_fwd": 0.0451,
+      "rmi_rev": 0.0319,
+      "sign_implied_ordering": "pre_comp -> main_comp"
+    },
+    "main_comp_stiffness": {
+      "net": 0.0027,
+      "asymmetry_ratio": 0.0676,
+      "rmi_fwd": 0.0392,
+      "rmi_rev": 0.0366,
+      "sign_implied_ordering": "main_comp -> stiffness"
+    },
+    "first_differencing_sensitivity": {
+      "produced_waste": {
+        "rmi_fwd": 0.0226,
+        "rmi_rev": 0.028,
+        "net": -0.0054,
+        "sign_implied_ordering": "waste -> produced"
+      },
+      "produced_cyl_main": {
+        "rmi_fwd": 0.0235,
+        "rmi_rev": 0.0216,
+        "net": 0.0019,
+        "sign_implied_ordering": "produced -> cyl_main"
+      },
+      "produced_main_comp": {
+        "rmi_fwd": 0.0365,
+        "rmi_rev": 0.0363,
+        "net": 0.0002,
+        "sign_implied_ordering": "produced -> main_comp"
+      },
+      "fom_main_comp": {
+        "rmi_fwd": 0.0116,
+        "rmi_rev": 0.013,
+        "net": -0.0014,
+        "sign_implied_ordering": "main_comp -> fom"
+      },
+      "main_comp_stiffness": {
+        "rmi_fwd": 0.0255,
+        "rmi_rev": 0.0267,
+        "net": -0.0012,
+        "sign_implied_ordering": "stiffness -> main_comp"
+      },
+      "pre_comp_main_comp": {
+        "rmi_fwd": 0.0265,
+        "rmi_rev": 0.0255,
+        "net": 0.001,
+        "sign_implied_ordering": "pre_comp -> main_comp"
+      },
+      "interpretation": "Produced-waste net magnitude attenuated by 98.8%; three of six net signs changed. These are descriptive sign changes, not directional reversals."
+    },
+    "batch_bootstrap": {
+      "resamples": 10000,
+      "unit": "batch",
+      "weighting": "equal",
+      "interval": "percentile 95%",
+      "raw_intervals_excluding_zero": 4,
+      "differenced_intervals_excluding_zero": 0,
+      "produced_waste_raw_ci": [
+        -0.6636,
+        -0.2656
+      ],
+      "produced_waste_differenced_ci": [
+        -0.0131,
+        0.0023
+      ],
+      "interpretation": "Descriptive batch-level uncertainty; same-sign proportions are not p-values or directional tests."
+    }
+  },
+  "ae_transfer": {
+    "random_cv_mean": 0.919,
+    "random_cv_std": 0.026,
+    "random_cv_ci_lower": 0.9,
+    "random_cv_ci_upper": 0.937,
+    "temporal_mean_authoritative": 0.525,
+    "temporal_std_authoritative": 0.0595,
+    "temporal_mean_single_run": 0.678,
+    "temporal_std_single_run": 0.134,
+    "temporal_folds_single_run": [
+      0.772,
+      0.631,
+      0.55,
+      0.576,
+      0.861
+    ],
+    "delta_random_to_temporal_authoritative": -0.394,
+    "description": "Random: batch-level CV (no leakage), 10 runs. Temporal: 20-run aggregate (authoritative) AND single representative run."
+  },
+  "ae_from_scratch": {
+    "temporal_mean": 0.745,
+    "temporal_std": 0.089,
+    "advantage_vs_pretrained_authoritative": 0.22,
+    "description": "Same architecture trained directly on Krka, 5-fold TimeSeriesSplit with per-fold normalization (leakage fixed 2026-07-23; previously 0.762 with global normalization)"
+  },
+  "xgboost_8feat": {
+    "random_cv_mean": 0.763,
+    "random_cv_std": 0.032,
+    "single_split": 0.723,
+    "temporal_mean": 0.692,
+    "temporal_std": 0.098,
+    "holdout_auc": 0.7355,
+    "delta": -0.071,
+    "description": "8 engineered features derived directly from shipped Process.zip + Laboratory.csv (incl. weekend from timestamps), 5-fold CV (random), single split, TimeSeriesSplit (temporal), and held-out risk stratification"
+  },
+  "xgboost_raw12d": {
+    "single_split": 0.954,
+    "temporal_mean": 0.754,
+    "temporal_std": 0.092,
+    "description": "12 raw batch-mean features, no global normalization (tree models are monotone-invariant), single split + TimeSeriesSplit"
+  },
+  "random_forest": {
+    "single_split": 0.737,
+    "temporal_mean": 0.692,
+    "temporal_std": 0.045,
+    "description": "8 engineered features, single split (random) and TimeSeriesSplit (temporal)"
+  },
+  "mlp_from_scratch": {
+    "temporal_mean": 0.71,
+    "temporal_std": 0.155,
+    "description": "MLP 12->8->4->4->1, TimeSeriesSplit"
+  },
+  "sensor_permutation": {
+    "real_auc": 0.7554,
+    "null_max_auc": 0.5869,
+    "p_value": 0.005,
+    "n_permutations": 200,
+    "description": "XGBoost on sensor matrix vs label-permuted null; real AUC exceeds all 200 nulls"
+  },
+  "spc_baseline": {
+    "auc_3sigma": 0.4655,
+    "description": "Univariate 3-sigma SPC rule on the shipped campaign data (quality_spc.py)"
+  },
+  "domain_randomization": {
+    "n_runs": 20,
+    "baseline_temporal_mean": 0.525,
+    "baseline_temporal_std": 0.0595,
+    "dr_temporal_mean": 0.557,
+    "dr_temporal_std": 0.039,
+    "delta_mean": 0.032,
+    "delta_std": 0.069,
+    "delta_ci_lower": 4e-05,
+    "delta_ci_upper": 0.06484,
+    "delta_p_ttest": 0.0498,
+    "delta_p_wilcoxon": 0.076,
+    "description": "20 independent runs, paired delta. NOTE: dr_temporal_std=0.039 is performance SD; delta_std=0.069 is paired-difference SD."
+  },
+  "network": {
+    "mi_edges_ranked": 33,
+    "mi_permutations": 2000,
+    "bonferroni_alpha": 0.000758,
+    "min_empirical_p": 0.0005,
+    "bootstrap_hub_stability_tbl_fill": {
+      "m_out_of_n_0.5": 0.792,
+      "m_out_of_n_0.632": 0.808,
+      "m_out_of_n_0.8": 0.814,
+      "m_out_of_n_0.9": 0.844,
+      "m_equals_n_deterministic": 1.0
+    },
+    "bootstrap_bridge_stability": {
+      "m_out_of_n_0.5": 0.6,
+      "m_out_of_n_0.632": 0.732,
+      "m_out_of_n_0.8": 0.792,
+      "m_out_of_n_0.9": 0.842,
+      "m_equals_n": 0.0,
+      "m_equals_n_note": "In the deterministic full-data evaluation the bridge is fom (single evaluation, no variability); the tbl_fill bridge frequency is 0 by construction."
+    },
+    "centrality_robustness_200boot": {
+      "degree_tbl_fill": 0.79,
+      "betweenness_tbl_fill": 0.84,
+      "eigenvector_top1_fom": 0.7,
+      "eigenvector_top1_tbl_fill": 0.085,
+      "pagerank_tbl_fill": 0.785
+    },
+    "topology_trajectory_switches": 5,
+    "switch_permutation_test": {
+      "observed_switches": 5,
+      "null_mean": 6.1,
+      "null_ci95": [
+        0,
+        13
+      ],
+      "p_value": 0.463
+    },
+    "threshold_bootstrap_bridge": "Bridge = tbl_fill for all thresholds at N=25-50 (threshold_bootstrap.json); ejection-fraction artefact removed.",
+    "cross_dataset": {
+      "compression_sim": {
+        "edges": 47,
+        "density": 0.7121,
+        "bridge": "waste -> tbl_fill (N>=20)"
+      },
+      "fermentation_sim": {
+        "edges": 36,
+        "density": 1.0,
+        "bridge": "Agitator -> CO2 across thresholds 10/20/30/36 (9 nodes, fully connected)",
+        "bridge_entropy_norm_range": [
+          0.362,
+          0.636
+        ],
+        "note": "Corrected 2026-07-23: build_graph previously injected the 12 Krka sensors into every cross-dataset graph, inflating the 9-node fermentation graph to 21 nodes and biasing normalized entropy/betweenness. Graphs are now built on each dataset's own node set."
+      },
+      "secom": "not recomputed (edge list not redistributed); legacy S9B topology values withdrawn (pre-revision node-polluting implementation)"
+    },
+    "description": "Bootstrap stability on the fixed top-33 MI network: 500 m-out-of-n bootstrap replicates (sampling with replacement) per ratio m/n in {0.5, 0.632, 0.8, 0.9}, plus one deterministic full-data evaluation at m = n; the separate multi-centrality analysis used 200 resamples (exp_network.py v3). 2,000 permutations give min p=0.0005 < Bonferroni 0.000758."
+  },
+  "statistics": {
+    "adf_stationary_overall_pct": 76.4,
+    "adf_stationary_n": 2123,
+    "adf_stationary_produced_pct": 5.5,
+    "adf_stationary_srel_pct": 99.0,
+    "k_sensitivity_edge_overlap": {
+      "k5_vs_k3": 0.94,
+      "k10_vs_k3": 0.88
+    },
+    "description": "ADF stationarity fractions and top-k edge-set overlap (exp_statistics.py v3)"
+  },
+  "quality_labels": {
+    "threshold": 0.15,
+    "threshold_pct": "0.15%",
+    "n_positive": 376,
+    "n_total": 1005,
+    "prevalence": 0.374,
+    "description": "ICH Q3B(R2) exploratory proxy"
+  }
+}

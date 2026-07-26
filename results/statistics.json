@@ -1,0 +1,107 @@
+{
+  "1_adf_stationarity": {
+    "tbl_speed": {
+      "n_tested": 200,
+      "pct_stationary": 88.5,
+      "median_p": 0.0
+    },
+    "fom": {
+      "n_tested": 200,
+      "pct_stationary": 87.5,
+      "median_p": 0.0
+    },
+    "main_comp": {
+      "n_tested": 200,
+      "pct_stationary": 98.5,
+      "median_p": 0.0
+    },
+    "tbl_fill": {
+      "n_tested": 200,
+      "pct_stationary": 63.0,
+      "median_p": 0.0002
+    },
+    "SREL": {
+      "n_tested": 200,
+      "pct_stationary": 99.0,
+      "median_p": 0.0
+    },
+    "pre_comp": {
+      "n_tested": 106,
+      "pct_stationary": 94.3,
+      "median_p": 0.0
+    },
+    "produced": {
+      "n_tested": 200,
+      "pct_stationary": 5.5,
+      "median_p": 1.0
+    },
+    "waste": {
+      "n_tested": 200,
+      "pct_stationary": 63.0,
+      "median_p": 0.0002
+    },
+    "cyl_main": {
+      "n_tested": 190,
+      "pct_stationary": 51.6,
+      "median_p": 0.0294
+    },
+    "cyl_pre": {
+      "n_tested": 30,
+      "pct_stationary": 90.0,
+      "median_p": 0.0
+    },
+    "stiffness": {
+      "n_tested": 197,
+      "pct_stationary": 97.5,
+      "median_p": 0.0
+    },
+    "ejection": {
+      "n_tested": 200,
+      "pct_stationary": 97.5,
+      "median_p": 0.0
+    }
+  },
+  "1_overall_stationary_pct": 76.4,
+  "1_method": "adfuller(maxlag=2) on all process segments per batch; zero-variance/short series skipped; sampling: evenly spaced 200 of 1005 batches",
+  "2_mi_k_sensitivity": {
+    "k3": {
+      "top_edge": "tbl_speed--fom",
+      "top_MI": 2.5362,
+      "cutoff_MI": 0.3553
+    },
+    "k5": {
+      "top_edge": "tbl_speed--fom",
+      "top_MI": 2.1561,
+      "cutoff_MI": 0.3164,
+      "overlap_with_k3": 0.9394,
+      "pearson_r_with_k3": 0.995,
+      "spearman_r_with_k3": 0.9894
+    },
+    "k10": {
+      "top_edge": "tbl_speed--fom",
+      "top_MI": 1.6658,
+      "cutoff_MI": 0.2694,
+      "overlap_with_k3": 0.8788,
+      "pearson_r_with_k3": 0.9758,
+      "spearman_r_with_k3": 0.9665
+    }
+  },
+  "2_method": "batch-mean MI identical to the submitted network; overlap = top-33 EDGE-SET intersection with k=3",
+  "3_bhattacharyya": {},
+  "3_mean_bc": null,
+  "3_status": "not computed: simulation raw data are not redistributed in this package; Table S18 values originate from the original analysis run with the external dataset",
+  "4_bridge_permutation": {
+    "observed_switches": 5,
+    "n_permutations": 1000,
+    "perm_mean": 6.1,
+    "perm_95ci": [
+      0,
+      13
+    ],
+    "p_value_upper": 0.661,
+    "p_value_lower": 0.463,
+    "p_value": 0.463,
+    "tie_rule": "all-zero betweenness networks have no bridge; emergence is not a switch"
+  },
+  "4_interpretation": "lower-tail p<0.05 would indicate fewer switches than random edge-weight noise (unusual stability); p>0.05 means the switch count is consistent with noise"
+}

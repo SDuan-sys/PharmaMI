@@ -1,0 +1,6 @@
+Resample Ratio,m_batches,tbl_fill Hub Stability,tbl_fill Bridge Stability,Bridge Summary
+50%,502,79.2%,60.0%,produced (20.0%)
+63.2%,635,80.8%,73.2%,cyl_pre (13.2%)
+80%,804,81.4%,79.2%,produced (12.2%)
+90%,904,84.4%,84.2%,produced (12.0%)
+100%,1005,100.0%,0.0%,fom (100.0%)

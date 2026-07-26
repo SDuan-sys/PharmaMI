@@ -1,0 +1,10 @@
+Condition,Temporal Mean,Std,Δ vs. 0.525 Baseline
+Standard pretraining (baseline),0.525,—,—
+Bias 10% σ,0.514,±0.107,−0.011
+Full DR (noise+bias+stretch),0.536,±0.186,+0.011
+Stretch only (0.8–1.2×),0.555,±0.163,+0.030
+Noise 15% σ,0.557,±0.064,+0.032
+Noise + Bias (no stretch),0.558,±0.105,+0.033
+Noise 30% σ,0.580,±0.153,+0.055
+Bias 20% σ,0.609,±0.144,+0.084
+Noise 30% + stretch (no bias),0.623,±0.135,+0.098

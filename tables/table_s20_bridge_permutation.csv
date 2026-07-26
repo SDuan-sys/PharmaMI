@@ -1,0 +1,4 @@
+Density regime,Edge range (N),Dominant bridge(s),Switches,Regime
+Sparse (d<0.50),1-32,"none (N=1), tbl_speed (N=2), produced (N=3-6), tbl_fill (N=7-30), fom (N=31-32)",3,Multi-bridge competition
+Intermediate (d≈0.50-0.65),33-42,"fom (N=33-34), produced (N=35-41), tbl_fill (N=42)",2,Transition zone
+Dense (d>0.65),43-66,tbl_fill (N=43-66),0,tbl_fill monopoly

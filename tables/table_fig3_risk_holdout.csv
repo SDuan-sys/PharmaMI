@@ -1,0 +1,5 @@
+Risk Level,Batches (Hold-out),Failures,Failure Rate,AUC_ho
+Low,37,3,8.1%,0.7355294745265405
+Low-Med,181,75,41.4%,0.7355294745265405
+Medium,76,53,69.7%,0.7355294745265405
+Med-High,7,7,100.0%,0.7355294745265405

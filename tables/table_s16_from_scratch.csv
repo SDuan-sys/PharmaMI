@@ -1,0 +1,4 @@
+Strategy,Temporal Mean,Std,Δ vs. AE+Transfer
+AE+Transfer (simulation pretrained),0.525,—,—
+MLP from-scratch (no pretraining),0.710,0.155,+0.185
+AE from-scratch (no pretraining),0.745,0.089,+0.220

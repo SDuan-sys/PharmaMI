@@ -1,0 +1,21 @@
+Method,Reference,Role in This Study,Modification
+MI (kNN estimator),Kraskov et al. [3]; Cover & Thomas [4],Core analysis,"Extended: 2,000 empirical permutation tests (min p=0.0005) + Bonferroni correction (α=7.58×10⁻⁴)"
+Granger causality,Granger [5],Core analysis,Standard bivariate OLS implementation
+Residualized lagged MI,Schreiber [1],Exploratory screen,"Not conditional transfer entropy; raw, first-difference, and equal-batch bootstrap sensitivity reported in Tables S2-S2C"
+3σ Anomaly Detection,—,Baseline,Standard implementation
+CUSUM,Page [6],Benchmark,Standard implementation
+EWMA,Roberts [7],Benchmark,Standard implementation
+Hotelling's T²,Hotelling [8],Benchmark,Standard implementation
+PCA-SPE,Jackson & Mudholkar [9],Benchmark,Standard implementation
+One-Class SVM,Schölkopf et al. [10],Benchmark,"Standard implementation, contamination=0.05"
+Local Outlier Factor,Breunig et al. [11],Benchmark,"Standard implementation, contamination=0.05"
+Isolation Forest,Liu et al. [12],Benchmark,"Standard implementation, contamination=0.05"
+XGBoost,—,Quality prediction,8 engineered features + 5-fold CV + permutation importance
+Random Forest,—,Risk stratification,Same 8-feature set
+LSTM-AE (1L),Antonucci et al. [13],Literature comparison,Different task: reconstruction-based fault detection -> AUC-based quality prediction. Original paper evaluates fault detection via rolling threshold on reconstruction error; lower AUC reflects the normality-vs-quality gap rather than architectural deficiency.
+LSTM-AE (3L),Aghaee et al. [14],Literature comparison,Different task: reconstruction + SPE/T² -> AUC-based quality prediction. Original paper evaluates fault detection rate on simulated faults; AUC-based quality assessment represents a different use case.
+Physics LSTM-AE,This study,Novel,"2× weighted reconstruction loss on produced, waste, and cyl_main sensors"
+MLP-AE,This study,Baseline,12->8->4->8->12 architecture
+AE+Transfer,Pan & Yang [15],Novel application,Simulation pretraining + Krka fine-tuning + classifier head (4->4->1)
+Quality labels,ICH Q3B(R2) [16],Label definition,Total impurities > 0.15% (exploratory ICH-derived proxy; product dose and impurity composition not disclosed)
+Tablet compression simulation,This study,Data generation,PharmaMI simulation framework mirroring Krka sensor schema

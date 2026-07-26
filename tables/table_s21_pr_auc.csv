@@ -1,0 +1,8 @@
+Method,Evaluation,AUC,PR-AUC,AUC ± Std,PR-AUC ± Std
+XGBoost (8 features),5-fold CV,0.7632,0.6526,±0.0325,±0.0369
+XGBoost (8 features),Single split 70/30,0.7228,0.6842,—,—
+Random Forest (8 features),Single split 70/30,0.7371,0.6849,—,—
+XGBoost (8 features),TimeSeriesSplit,0.6923,0.5455,±0.0977,±0.1345
+Random Forest (8 features),TimeSeriesSplit,0.6916,0.5325,±0.0454,±0.1165
+MLP-AE (reconstruction),Single split 70/30 (window-level),0.9288,0.7000,—,—
+MLP-AE (reconstruction),TimeSeriesSplit (12D batch-mean),0.5194,0.4185,±0.1360,±0.1635

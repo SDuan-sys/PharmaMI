@@ -1,0 +1,4 @@
+method,n_edges,Jaccard_vs_MI,Jaccard_vs_PartialCorr,Jaccard_vs_LASSO
+MI,33,,0.34,0.3261
+PartialCorr,34,0.34,,0.3191
+LASSO,28,0.3261,0.3191,

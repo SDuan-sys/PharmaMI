@@ -1,0 +1,5 @@
+Centrality,tbl_fill Stability,produced Stability,Next Competitor
+Weighted Degree,79.0%,7.5%,fom (10.5%)
+Betweenness,84.0%,14.0%,produced (14.0%)
+Eigenvector,8.5%,0.0%,"fom (70.0%, dominant)"
+PageRank,78.5%,14.5%,produced (14.5%)

@@ -1,0 +1,4 @@
+correction,alpha,n_edges
+Uncorrected(p<0.05),0.05,64
+Uncorrected(p<0.01),0.01,63
+Bonferroni,0.000758,61

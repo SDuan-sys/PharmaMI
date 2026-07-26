@@ -1,0 +1,10 @@
+Augmentation Strategy,Temporal Mean,Std,Δ vs. Baseline,Interpretation
+Standard pretraining (baseline),0.525,—,—,—
+Systematic bias 10% σ,0.514,±0.107,−0.011,Mild degradation
+Full DR (noise 0–15% + bias ±10% + stretch 0.8–1.2×),0.536,±0.186,+0.011,—
+Temporal stretch only (0.8–1.2×),0.555,±0.163,+0.030,—
+Gaussian noise 15% σ,0.557,±0.064,+0.032,—
+Noise+bias (no stretch),0.558,±0.105,+0.033,—
+Gaussian noise 30% σ,0.580,±0.153,+0.055,—
+Systematic bias 20% σ,0.609,±0.144,+0.084,—
+Noise 30% + stretch (no bias),0.623,±0.135,+0.098,Best performance; suggestive of diversity–noise trade-off (see Discussion)

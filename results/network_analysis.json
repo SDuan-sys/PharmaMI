@@ -1,0 +1,939 @@
+{
+  "experiment_1_bridge_contestability": {
+    "Krka": {
+      "n_nodes": 12,
+      "n_edges": 66,
+      "max_edges": 66,
+      "density": 1.0,
+      "entropy_across_thresholds": [
+        {
+          "threshold": 10,
+          "density": 0.1515,
+          "bridge_entropy_norm": 0.3585,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.4364
+        },
+        {
+          "threshold": 20,
+          "density": 0.303,
+          "bridge_entropy_norm": 0.3897,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.3091
+        },
+        {
+          "threshold": 30,
+          "density": 0.4545,
+          "bridge_entropy_norm": 0.4313,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.1273
+        },
+        {
+          "threshold": 40,
+          "density": 0.6061,
+          "bridge_entropy_norm": 0.513,
+          "top_bridge": "produced",
+          "top_bt": 0.1636
+        },
+        {
+          "threshold": 50,
+          "density": 0.7576,
+          "bridge_entropy_norm": 0.4971,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.2182
+        },
+        {
+          "threshold": 66,
+          "density": 1.0,
+          "bridge_entropy_norm": 0.5011,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.2
+        }
+      ]
+    },
+    "CompressionSim": {
+      "n_nodes": 12,
+      "n_edges": 47,
+      "max_edges": 66,
+      "density": 0.7121,
+      "entropy_across_thresholds": [
+        {
+          "threshold": 10,
+          "density": 0.1515,
+          "bridge_entropy_norm": 0.2484,
+          "top_bridge": "waste",
+          "top_bt": 0.1636
+        },
+        {
+          "threshold": 20,
+          "density": 0.303,
+          "bridge_entropy_norm": 0.5309,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.3818
+        },
+        {
+          "threshold": 30,
+          "density": 0.4545,
+          "bridge_entropy_norm": 0.5395,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.2909
+        },
+        {
+          "threshold": 40,
+          "density": 0.6061,
+          "bridge_entropy_norm": 0.6104,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.4
+        },
+        {
+          "threshold": 47,
+          "density": 0.7121,
+          "bridge_entropy_norm": 0.6104,
+          "top_bridge": "tbl_fill",
+          "top_bt": 0.4
+        }
+      ]
+    },
+    "FermentationSim": {
+      "n_nodes": 9,
+      "n_edges": 36,
+      "max_edges": 36,
+      "density": 1.0,
+      "entropy_across_thresholds": [
+        {
+          "threshold": 10,
+          "density": 0.2778,
+          "bridge_entropy_norm": 0.4784,
+          "top_bridge": "Agitator",
+          "top_bt": 0.4643
+        },
+        {
+          "threshold": 20,
+          "density": 0.5556,
+          "bridge_entropy_norm": 0.6363,
+          "top_bridge": "CO2",
+          "top_bt": 0.2857
+        },
+        {
+          "threshold": 30,
+          "density": 0.8333,
+          "bridge_entropy_norm": 0.4097,
+          "top_bridge": "CO2",
+          "top_bt": 0.1786
+        },
+        {
+          "threshold": 36,
+          "density": 1.0,
+          "bridge_entropy_norm": 0.3624,
+          "top_bridge": "CO2",
+          "top_bt": 0.1786
+        }
+      ]
+    },
+    "SECOM": {
+      "n_nodes": 0,
+      "n_edges": 0,
+      "max_edges": 0,
+      "density": 0,
+      "entropy_across_thresholds": []
+    }
+  },
+  "experiment_2_density_sweep": {
+    "N33": {
+      "edges": 33,
+      "density": 0.5,
+      "bridge_entropy_norm": 0.4342,
+      "bridge_gini": 0.7738,
+      "top3_bridges": [
+        [
+          "fom",
+          0.1091
+        ],
+        [
+          "tbl_fill",
+          0.0727
+        ],
+        [
+          "cyl_pre",
+          0.0727
+        ]
+      ],
+      "top_bridge": "fom",
+      "top_bridge_bt": 0.1091
+    },
+    "N35": {
+      "edges": 35,
+      "density": 0.5303,
+      "bridge_entropy_norm": 0.5316,
+      "bridge_gini": 0.7292,
+      "top3_bridges": [
+        [
+          "produced",
+          0.1636
+        ],
+        [
+          "fom",
+          0.1091
+        ],
+        [
+          "tbl_fill",
+          0.1091
+        ]
+      ],
+      "top_bridge": "produced",
+      "top_bridge_bt": 0.1636
+    },
+    "N38": {
+      "edges": 38,
+      "density": 0.5758,
+      "bridge_entropy_norm": 0.513,
+      "bridge_gini": 0.75,
+      "top3_bridges": [
+        [
+          "produced",
+          0.1636
+        ],
+        [
+          "tbl_fill",
+          0.1091
+        ],
+        [
+          "fom",
+          0.0909
+        ]
+      ],
+      "top_bridge": "produced",
+      "top_bridge_bt": 0.1636
+    },
+    "N40": {
+      "edges": 40,
+      "density": 0.6061,
+      "bridge_entropy_norm": 0.513,
+      "bridge_gini": 0.75,
+      "top3_bridges": [
+        [
+          "produced",
+          0.1636
+        ],
+        [
+          "tbl_fill",
+          0.1091
+        ],
+        [
+          "fom",
+          0.0909
+        ]
+      ],
+      "top_bridge": "produced",
+      "top_bridge_bt": 0.1636
+    },
+    "N43": {
+      "edges": 43,
+      "density": 0.6515,
+      "bridge_entropy_norm": 0.4703,
+      "bridge_gini": 0.7854,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2909
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.0909
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2909
+    },
+    "N46": {
+      "edges": 46,
+      "density": 0.697,
+      "bridge_entropy_norm": 0.4757,
+      "bridge_gini": 0.7812,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2727
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.0909
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2727
+    },
+    "N48": {
+      "edges": 48,
+      "density": 0.7273,
+      "bridge_entropy_norm": 0.4971,
+      "bridge_gini": 0.7611,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2182
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.1091
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2182
+    },
+    "N51": {
+      "edges": 51,
+      "density": 0.7727,
+      "bridge_entropy_norm": 0.5011,
+      "bridge_gini": 0.7557,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.1091
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2
+    },
+    "N54": {
+      "edges": 54,
+      "density": 0.8182,
+      "bridge_entropy_norm": 0.5011,
+      "bridge_gini": 0.7557,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.1091
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2
+    },
+    "N56": {
+      "edges": 56,
+      "density": 0.8485,
+      "bridge_entropy_norm": 0.5011,
+      "bridge_gini": 0.7557,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.1091
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2
+    },
+    "N59": {
+      "edges": 59,
+      "density": 0.8939,
+      "bridge_entropy_norm": 0.5011,
+      "bridge_gini": 0.7557,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.1091
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2
+    },
+    "N62": {
+      "edges": 62,
+      "density": 0.9394,
+      "bridge_entropy_norm": 0.5011,
+      "bridge_gini": 0.7557,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.1091
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2
+    },
+    "N64": {
+      "edges": 64,
+      "density": 0.9697,
+      "bridge_entropy_norm": 0.5011,
+      "bridge_gini": 0.7557,
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.2
+        ],
+        [
+          "produced",
+          0.1818
+        ],
+        [
+          "fom",
+          0.1091
+        ]
+      ],
+      "top_bridge": "tbl_fill",
+      "top_bridge_bt": 0.2
+    }
+  },
+  "experiment_2_bridge_switches": {
+    "total_switches": 5,
+    "trajectory": [
+      {
+        "N": 1,
+        "bridge": "none"
+      },
+      {
+        "N": 2,
+        "bridge": "tbl_speed"
+      },
+      {
+        "N": 3,
+        "bridge": "produced"
+      },
+      {
+        "N": 4,
+        "bridge": "produced"
+      },
+      {
+        "N": 5,
+        "bridge": "produced"
+      },
+      {
+        "N": 6,
+        "bridge": "produced"
+      },
+      {
+        "N": 7,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 8,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 9,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 10,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 11,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 12,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 13,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 14,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 15,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 16,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 17,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 18,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 19,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 20,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 21,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 22,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 23,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 24,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 25,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 26,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 27,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 28,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 29,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 30,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 31,
+        "bridge": "fom"
+      },
+      {
+        "N": 32,
+        "bridge": "fom"
+      },
+      {
+        "N": 33,
+        "bridge": "fom"
+      },
+      {
+        "N": 34,
+        "bridge": "fom"
+      },
+      {
+        "N": 35,
+        "bridge": "produced"
+      },
+      {
+        "N": 36,
+        "bridge": "produced"
+      },
+      {
+        "N": 37,
+        "bridge": "produced"
+      },
+      {
+        "N": 38,
+        "bridge": "produced"
+      },
+      {
+        "N": 39,
+        "bridge": "produced"
+      },
+      {
+        "N": 40,
+        "bridge": "produced"
+      },
+      {
+        "N": 41,
+        "bridge": "produced"
+      },
+      {
+        "N": 42,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 43,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 44,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 45,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 46,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 47,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 48,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 49,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 50,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 51,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 52,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 53,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 54,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 55,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 56,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 57,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 58,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 59,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 60,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 61,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 62,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 63,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 64,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 65,
+        "bridge": "tbl_fill"
+      },
+      {
+        "N": 66,
+        "bridge": "tbl_fill"
+      }
+    ]
+  },
+  "experiment_3_bootstrap_sensitivity": {
+    "ratio_0.500": {
+      "n_sample": 502,
+      "n_bootstrap": 500,
+      "tbl_fill_hub_stability": 0.792,
+      "tbl_fill_bridge_stability": 0.6,
+      "top3_hubs": [
+        [
+          "tbl_fill",
+          0.792
+        ],
+        [
+          "fom",
+          0.1
+        ],
+        [
+          "produced",
+          0.1
+        ]
+      ],
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.6
+        ],
+        [
+          "produced",
+          0.2
+        ],
+        [
+          "cyl_pre",
+          0.156
+        ]
+      ]
+    },
+    "ratio_0.632": {
+      "n_sample": 635,
+      "n_bootstrap": 500,
+      "tbl_fill_hub_stability": 0.808,
+      "tbl_fill_bridge_stability": 0.732,
+      "top3_hubs": [
+        [
+          "tbl_fill",
+          0.808
+        ],
+        [
+          "fom",
+          0.12
+        ],
+        [
+          "produced",
+          0.068
+        ]
+      ],
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.732
+        ],
+        [
+          "cyl_pre",
+          0.132
+        ],
+        [
+          "produced",
+          0.102
+        ]
+      ]
+    },
+    "ratio_0.800": {
+      "n_sample": 804,
+      "n_bootstrap": 500,
+      "tbl_fill_hub_stability": 0.814,
+      "tbl_fill_bridge_stability": 0.792,
+      "top3_hubs": [
+        [
+          "tbl_fill",
+          0.814
+        ],
+        [
+          "produced",
+          0.112
+        ],
+        [
+          "fom",
+          0.07
+        ]
+      ],
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.792
+        ],
+        [
+          "produced",
+          0.122
+        ],
+        [
+          "cyl_pre",
+          0.074
+        ]
+      ]
+    },
+    "ratio_0.900": {
+      "n_sample": 904,
+      "n_bootstrap": 500,
+      "tbl_fill_hub_stability": 0.844,
+      "tbl_fill_bridge_stability": 0.842,
+      "top3_hubs": [
+        [
+          "tbl_fill",
+          0.844
+        ],
+        [
+          "fom",
+          0.072
+        ],
+        [
+          "produced",
+          0.056
+        ]
+      ],
+      "top3_bridges": [
+        [
+          "tbl_fill",
+          0.842
+        ],
+        [
+          "produced",
+          0.12
+        ],
+        [
+          "cyl_pre",
+          0.028
+        ]
+      ]
+    },
+    "ratio_1.000": {
+      "n_sample": 1005,
+      "n_bootstrap": 500,
+      "tbl_fill_hub_stability": 1.0,
+      "tbl_fill_bridge_stability": 0.0,
+      "top3_hubs": [
+        [
+          "tbl_fill",
+          1.0
+        ]
+      ],
+      "top3_bridges": [
+        [
+          "fom",
+          1.0
+        ]
+      ]
+    }
+  },
+  "experiment_4_multi_centrality": {
+    "degree_weighted": {
+      "valid_samples": 200,
+      "top5_stability": [
+        [
+          "tbl_fill",
+          0.79
+        ],
+        [
+          "fom",
+          0.105
+        ],
+        [
+          "produced",
+          0.075
+        ],
+        [
+          "tbl_speed",
+          0.03
+        ]
+      ],
+      "tbl_fill_stability": 0.79,
+      "produced_stability": 0.075
+    },
+    "betweenness": {
+      "valid_samples": 200,
+      "top5_stability": [
+        [
+          "tbl_fill",
+          0.84
+        ],
+        [
+          "produced",
+          0.14
+        ],
+        [
+          "cyl_pre",
+          0.02
+        ]
+      ],
+      "tbl_fill_stability": 0.84,
+      "produced_stability": 0.14
+    },
+    "eigenvector": {
+      "valid_samples": 200,
+      "top5_stability": [
+        [
+          "fom",
+          0.7
+        ],
+        [
+          "tbl_speed",
+          0.215
+        ],
+        [
+          "tbl_fill",
+          0.085
+        ]
+      ],
+      "tbl_fill_stability": 0.085,
+      "produced_stability": 0.0
+    },
+    "pagerank": {
+      "valid_samples": 200,
+      "top5_stability": [
+        [
+          "tbl_fill",
+          0.785
+        ],
+        [
+          "produced",
+          0.145
+        ],
+        [
+          "fom",
+          0.05
+        ],
+        [
+          "tbl_speed",
+          0.02
+        ]
+      ],
+      "tbl_fill_stability": 0.785,
+      "produced_stability": 0.145
+    }
+  }
+}

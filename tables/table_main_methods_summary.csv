@@ -1,0 +1,11 @@
+method,AUC_CV,AUC_std,AUC_single,AUC_Temporal,Δ,category,notes
+XGBoost (8 features),0.763,0.032,0.723,0.692,−0.071,Gradient Boosting,5-fold CV
+AE+Transfer (this study),0.919,0.026,—,0.525,−0.394,Deep Learning (Transfer),"10-run batch-level CV no leakage; random CV on 200 initial-segment windows, temporal on full-campaign batch means (not like-for-like)"
+MLP-AE (reconstruction),—,—,0.929,—,—,Deep Learning (Reconstruction),Single split 70/30 normal only
+LSTM-AE (1L),0.731,0.033,—,—,—,Deep Learning (Reconstruction),5-fold CV
+Physics LSTM-AE,0.714,0.057,—,—,—,Deep Learning (Reconstruction),5-fold CV
+LSTM-AE (3L),0.722,0.066,—,—,—,Deep Learning (Reconstruction),5-fold CV
+RF (with anomaly_score),—,—,0.737,0.692,−0.045,Tree Ensemble,Single split 70/30 (8 features)
+XGBoost (12 raw),—,—,0.954,0.754,−0.200,Gradient Boosting,Single split → temporal
+AE from scratch,—,—,—,0.745,—,Deep Learning,Temporal only
+3σ Anomaly Score,—,—,0.466,—,—,Baseline,

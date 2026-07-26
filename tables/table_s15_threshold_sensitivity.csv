@@ -1,0 +1,8 @@
+N Edges,Density,tbl_fill Hub,tbl_fill Bridge,Dominant Bridge
+25,0.379,70.0%,67.5%,tbl_fill (67.5%) vs produced (25.0%)
+30,0.455,83.5%,74.5%,tbl_fill (74.5%) vs produced (22.0%)
+33,0.5,78.0%,82.5%,tbl_fill (82.5%)
+36,0.545,69.0%,88.0%,tbl_fill (88.0%)
+40,0.606,83.5%,92.5%,tbl_fill (92.5%)
+45,0.682,83.5%,83.5%,tbl_fill (83.5%)
+50,0.758,92.0%,90.0%,tbl_fill (90.0%)

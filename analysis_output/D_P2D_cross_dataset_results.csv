@@ -1,0 +1,4 @@
+dataset,n_edges,density,hub_sensor,hub_weighted_degree,mean_mi
+IndPenSim_Compression,47,0.712,tbl_fill,3.488,0.215
+IndPenSim_Fermentation,36,1.0,Biomass,1.976,0.213
+Krka_Real,33,0.5,tbl_fill,6.153,0.619

@@ -1,0 +1,252 @@
+{
+  "mi_threshold_sensitivity": {
+    "N25": {
+      "threshold": 25,
+      "density": 0.3788,
+      "n_bootstrap": 200,
+      "tbl_fill_hub_pct": 0.7,
+      "tbl_fill_bridge_pct": 0.675,
+      "top_hubs": [
+        [
+          "tbl_fill",
+          0.7
+        ],
+        [
+          "fom",
+          0.22
+        ],
+        [
+          "produced",
+          0.075
+        ]
+      ],
+      "top_bridges": [
+        [
+          "tbl_fill",
+          0.675
+        ],
+        [
+          "produced",
+          0.25
+        ],
+        [
+          "fom",
+          0.075
+        ]
+      ]
+    },
+    "N30": {
+      "threshold": 30,
+      "density": 0.4545,
+      "n_bootstrap": 200,
+      "tbl_fill_hub_pct": 0.835,
+      "tbl_fill_bridge_pct": 0.745,
+      "top_hubs": [
+        [
+          "tbl_fill",
+          0.835
+        ],
+        [
+          "fom",
+          0.12
+        ],
+        [
+          "produced",
+          0.03
+        ]
+      ],
+      "top_bridges": [
+        [
+          "tbl_fill",
+          0.745
+        ],
+        [
+          "produced",
+          0.22
+        ],
+        [
+          "fom",
+          0.015
+        ]
+      ]
+    },
+    "N33": {
+      "threshold": 33,
+      "density": 0.5,
+      "n_bootstrap": 200,
+      "tbl_fill_hub_pct": 0.78,
+      "tbl_fill_bridge_pct": 0.825,
+      "top_hubs": [
+        [
+          "tbl_fill",
+          0.78
+        ],
+        [
+          "tbl_speed",
+          0.095
+        ],
+        [
+          "fom",
+          0.095
+        ]
+      ],
+      "top_bridges": [
+        [
+          "tbl_fill",
+          0.825
+        ],
+        [
+          "produced",
+          0.16
+        ],
+        [
+          "fom",
+          0.01
+        ]
+      ]
+    },
+    "N36": {
+      "threshold": 36,
+      "density": 0.5455,
+      "n_bootstrap": 200,
+      "tbl_fill_hub_pct": 0.69,
+      "tbl_fill_bridge_pct": 0.88,
+      "top_hubs": [
+        [
+          "tbl_fill",
+          0.69
+        ],
+        [
+          "fom",
+          0.13
+        ],
+        [
+          "tbl_speed",
+          0.125
+        ]
+      ],
+      "top_bridges": [
+        [
+          "tbl_fill",
+          0.88
+        ],
+        [
+          "produced",
+          0.115
+        ],
+        [
+          "cyl_pre",
+          0.005
+        ]
+      ]
+    },
+    "N40": {
+      "threshold": 40,
+      "density": 0.6061,
+      "n_bootstrap": 200,
+      "tbl_fill_hub_pct": 0.835,
+      "tbl_fill_bridge_pct": 0.925,
+      "top_hubs": [
+        [
+          "tbl_fill",
+          0.835
+        ],
+        [
+          "fom",
+          0.085
+        ],
+        [
+          "produced",
+          0.065
+        ]
+      ],
+      "top_bridges": [
+        [
+          "tbl_fill",
+          0.925
+        ],
+        [
+          "produced",
+          0.05
+        ],
+        [
+          "cyl_pre",
+          0.025
+        ]
+      ]
+    },
+    "N45": {
+      "threshold": 45,
+      "density": 0.6818,
+      "n_bootstrap": 200,
+      "tbl_fill_hub_pct": 0.835,
+      "tbl_fill_bridge_pct": 0.835,
+      "top_hubs": [
+        [
+          "tbl_fill",
+          0.835
+        ],
+        [
+          "fom",
+          0.14
+        ],
+        [
+          "produced",
+          0.025
+        ]
+      ],
+      "top_bridges": [
+        [
+          "tbl_fill",
+          0.835
+        ],
+        [
+          "cyl_pre",
+          0.13
+        ],
+        [
+          "produced",
+          0.025
+        ]
+      ]
+    },
+    "N50": {
+      "threshold": 50,
+      "density": 0.7576,
+      "n_bootstrap": 200,
+      "tbl_fill_hub_pct": 0.92,
+      "tbl_fill_bridge_pct": 0.9,
+      "top_hubs": [
+        [
+          "tbl_fill",
+          0.92
+        ],
+        [
+          "fom",
+          0.07
+        ],
+        [
+          "produced",
+          0.01
+        ]
+      ],
+      "top_bridges": [
+        [
+          "tbl_fill",
+          0.9
+        ],
+        [
+          "cyl_pre",
+          0.055
+        ],
+        [
+          "produced",
+          0.03
+        ]
+      ]
+    }
+  },
+  "n_bootstraps_per_threshold": 200,
+  "estimator": "batch-mean MI (identical to sensor_mi_network.py); hub=weighted degree on MI strength; bridge=betweenness on inverse-MI distance",
+  "interpretation": "tbl_fill hub stability should be robust across thresholds 25-50 if the finding is independent of the empirical N=33 choice"
+}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+
+# Office temporary lock files
+~$*.docx
+~$*.doc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large local-only artifacts (not redistributed)
+*.tmp

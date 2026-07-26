@@ -1,0 +1,14 @@
+Sensor,N Tested,% Stationary (p<0.05),Median ADF p
+SREL,200,99.0%,<0.001
+main_comp,200,98.5%,<0.001
+stiffness,197,97.5%,<0.001
+ejection,200,97.5%,<0.001
+pre_comp,106,94.3%,<0.001
+cyl_pre,30,90.0%,<0.001
+tbl_speed,200,88.5%,<0.001
+fom,200,87.5%,<0.001
+tbl_fill,200,63.0%,<0.001
+waste,200,63.0%,<0.001
+cyl_main,190,51.6%,0.029
+produced,200,5.5%,1.0
+Overall,2123,76.4%,—
